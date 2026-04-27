@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.stunnel.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "stunnel",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "stunnel"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.74-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9800e2b1fbb5adf4de99a4d3766edf8bd805e6a8e6ebce405b44370eb041691a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ef31b5c9a2602dba14ac8dedab1ef16be667c5d6e772e3fe896c471b9f22dfde"
+        }
+      ],
+      "purl": "pkg:rpm/stunnel@5.74-1",
+      "type": "library",
+      "version": "5.74-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9bef235ab5d24a2a8dff6485dfd782ed235f4407e9bc8716deb383fc80cd6230"
+        }
+      ],
+      "name": "stunnel-5.74.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.stunnel.org/downloads/archive/5.x/stunnel-5.74.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "stunnel-5.74.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bcb0cf8bb1d07bd226c07a88bd7c611b7c63fd84abc0f840efb4456f294a0b45"
+        }
+      ],
+      "name": "stunnel.sysusers.conf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "stunnel.sysusers.conf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "stunnel.sysusers.conf"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.stunnel.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "stunnel",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "stunnel"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.74-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9800e2b1fbb5adf4de99a4d3766edf8bd805e6a8e6ebce405b44370eb041691a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ef31b5c9a2602dba14ac8dedab1ef16be667c5d6e772e3fe896c471b9f22dfde"
+        }
+      ],
+      "purl": "pkg:rpm/stunnel@5.74-1",
+      "type": "library",
+      "version": "5.74-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

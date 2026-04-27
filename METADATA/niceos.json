@@ -1,0 +1,111 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:stunnel:stunnel:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "openssl-devel"
+    ],
+    "Requires": [
+      "libnsl",
+      "openssl-libs",
+      "perl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/stunnel@5.74-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "ef31b5c9a2602dba14ac8dedab1ef16be667c5d6e772e3fe896c471b9f22dfde",
+  "metadata_format": 2,
+  "package_dir": "stunnel",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/stunnel.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "stunnel-5.74.tar.gz",
+        "gost12": "f2d4f86761a59e4122b1714941f3c29497768b8857f72ce71584dc8cd87e44cd",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "stunnel-5.74.tar.gz",
+        "remote_url": "https://www.stunnel.org/downloads/archive/5.x/stunnel-5.74.tar.gz",
+        "sha256": "9bef235ab5d24a2a8dff6485dfd782ed235f4407e9bc8716deb383fc80cd6230",
+        "size": 904360,
+        "token": "https://www.stunnel.org/downloads/archive/5.x/stunnel-5.74.tar.gz",
+        "wanted": "stunnel-5.74.tar.gz"
+      },
+      {
+        "dst_name": "stunnel.sysusers.conf",
+        "gost12": "860be14845c8d6ca08e1851b3b9e71e56b9fee03da09d57d8280c330e9d26a58",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "stunnel.sysusers.conf",
+        "remote_url": null,
+        "sha256": "bcb0cf8bb1d07bd226c07a88bd7c611b7c63fd84abc0f840efb4456f294a0b45",
+        "size": 64,
+        "token": "stunnel.sysusers.conf",
+        "wanted": "stunnel.sysusers.conf"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 2,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "5.74-1",
+    "gost12": "2e6932e254308db528da0fbab4998a222b39f7b94bc6ca8ac0fa7d720d079730",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "stunnel",
+    "preprocessed_sha256": "aecc569502cc8bbb2c6135071465140e4a7be4de0db32319a4da5513c2849ad8",
+    "release": "1",
+    "sha256": "9800e2b1fbb5adf4de99a4d3766edf8bd805e6a8e6ebce405b44370eb041691a",
+    "summary": "Program for creating secure SSL/TLS connections",
+    "url": "https://www.stunnel.org",
+    "version": "5.74"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.stunnel.org"
+    ]
+  }
+}

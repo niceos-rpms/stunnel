@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 2,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "stunnel-5.74.tar.gz",
+      "gost12": "f2d4f86761a59e4122b1714941f3c29497768b8857f72ce71584dc8cd87e44cd",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "stunnel-5.74.tar.gz",
+      "remote_url": "https://www.stunnel.org/downloads/archive/5.x/stunnel-5.74.tar.gz",
+      "sha256": "9bef235ab5d24a2a8dff6485dfd782ed235f4407e9bc8716deb383fc80cd6230",
+      "size": 904360,
+      "token": "https://www.stunnel.org/downloads/archive/5.x/stunnel-5.74.tar.gz",
+      "wanted": "stunnel-5.74.tar.gz"
+    },
+    {
+      "dst_name": "stunnel.sysusers.conf",
+      "gost12": "860be14845c8d6ca08e1851b3b9e71e56b9fee03da09d57d8280c330e9d26a58",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "stunnel.sysusers.conf",
+      "remote_url": null,
+      "sha256": "bcb0cf8bb1d07bd226c07a88bd7c611b7c63fd84abc0f840efb4456f294a0b45",
+      "size": 64,
+      "token": "stunnel.sysusers.conf",
+      "wanted": "stunnel.sysusers.conf"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "stunnel",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "5.74-1",
+    "name": "stunnel",
+    "release": "1",
+    "version": "5.74"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "stunnel.spec",
+    "gost12": "2e6932e254308db528da0fbab4998a222b39f7b94bc6ca8ac0fa7d720d079730",
+    "preprocessed_sha256": "aecc569502cc8bbb2c6135071465140e4a7be4de0db32319a4da5513c2849ad8",
+    "sha256": "9800e2b1fbb5adf4de99a4d3766edf8bd805e6a8e6ebce405b44370eb041691a"
+  }
+}
